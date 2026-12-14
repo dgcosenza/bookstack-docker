@@ -1,0 +1,47 @@
+services:
+  mariadb:
+    image: dgcosenza/mariadb:latest
+    restart: unless-stopped
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    volumes:
+      - bookstack_db:/var/lib/mysql
+    environment:
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:?Set DB_ROOT_PASSWORD in .env}
+      MARIADB_DATABASE: bookstack
+      MARIADB_USER: bookstack
+      MARIADB_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD in .env}
+    networks: [internal]
+
+  bookstack:
+    image: dgcosenza/bookstack:latest
+    restart: unless-stopped
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    tmpfs:
+      - /tmp:uid=33,gid=33,mode=1777,size=64m
+    depends_on:
+      mariadb:
+        condition: service_healthy
+    environment:
+      APP_URL: ${BOOKSTACK_URL:-http://localhost:8080}
+      APP_KEY: ${BOOKSTACK_APP_KEY:?Set BOOKSTACK_APP_KEY in .env}
+      DB_HOST: mariadb
+      DB_DATABASE: bookstack
+      DB_USERNAME: bookstack
+      DB_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD in .env}
+    volumes:
+      - bookstack_uploads:/var/www/bookstack/public/uploads
+      - bookstack_storage:/var/www/bookstack/storage/uploads
+    ports:
+      - "127.0.0.1:8080:8080"
+    networks: [internal]
+
+volumes:
+  bookstack_db:
+  bookstack_uploads:
+  bookstack_storage:
+
+networks:
+  internal:
+    internal: true
