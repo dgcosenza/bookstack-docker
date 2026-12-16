@@ -11,7 +11,7 @@
   ],
   "sizes_mb": {
     "amd64": "218.6",
-    "arm64": "211.2"
+    "arm64": "211.1"
   },
   "signed": true,
   "slsa_provenance": true,
@@ -22,10 +22,10 @@
   "base_image": "debian:trixie-slim",
   "base_digest": "sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0",
   "debian_version": "13.8",
-  "build_date": "2026-12-15",
-  "built_at_utc": "2026-12-15T02:52:59Z",
-  "image_digest": "dgcosenza/bookstack@sha256:b0f7cabf1dc4cd5ad7d57c20411a7bc497cbb11630d7e202d7aaea1f75bb5460",
-  "ghcr_digest": "ghcr.io/dgcosenza/bookstack@sha256:b0f7cabf1dc4cd5ad7d57c20411a7bc497cbb11630d7e202d7aaea1f75bb5460",
+  "build_date": "2026-12-16",
+  "built_at_utc": "2026-12-16T02:40:54Z",
+  "image_digest": "dgcosenza/bookstack@sha256:15a28fcfaefc2194dfafb5d2a4dcaf30071138576a946c718ef5c9873248948b",
+  "ghcr_digest": "ghcr.io/dgcosenza/bookstack@sha256:15a28fcfaefc2194dfafb5d2a4dcaf30071138576a946c718ef5c9873248948b",
   "fixable_critical_high": 0,
   "unfixed_cves": [
     "CVE-2013-7445",
@@ -44,11 +44,11 @@
     "CVE-2026-119373",
     "CVE-2026-119374",
     "CVE-2026-119379",
+    "CVE-2026-119586",
     "CVE-2026-12064",
     "CVE-2026-137992",
     "CVE-2026-139082",
     "CVE-2026-139120",
-    "CVE-2026-139310",
     "CVE-2026-139706",
     "CVE-2026-139738",
     "CVE-2026-139795",
@@ -89,9 +89,9 @@
     "CVE-2026-86144",
     "CVE-2026-89675",
     "CVE-2026-90315",
+    "CVE-2026-91094",
     "CVE-2026-9538",
     "CVE-2026-98118",
-    "CVE-2026-98364",
-    "CVE-2026-99906"
+    "CVE-2026-98364"
   ]
 }
