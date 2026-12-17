@@ -58,21 +58,14 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 218.7 MB, arm64: 211.2 MB` |
-| Last verified build (UTC) | `2026-12-16` |
-| Published multi-arch digest | `dgcosenza/bookstack@sha256:42e2fb9affd0b4fa4650aa6136829e5f5614be4eeb1a4491d06653cf1016b21b` |
-| GHCR mirror | `ghcr.io/dgcosenza/bookstack@sha256:42e2fb9affd0b4fa4650aa6136829e5f5614be4eeb1a4491d06653cf1016b21b` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/bookstack@sha256:42e2fb9affd0b4fa4650aa6136829e5f5614be4eeb1a4491d06653cf1016b21b` |
+| Last verified build (UTC) | `2026-12-17` |
+| Published multi-arch digest | `dgcosenza/bookstack@sha256:5665015d6580166b2cdf98a7d6de8838c0e40d21e25b2b97c739b814a031a29d` |
+| GHCR mirror | `ghcr.io/dgcosenza/bookstack@sha256:5665015d6580166b2cdf98a7d6de8838c0e40d21e25b2b97c739b814a031a29d` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/bookstack@sha256:5665015d6580166b2cdf98a7d6de8838c0e40d21e25b2b97c739b814a031a29d` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (65 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (57 upstream-unfixed) |
 
-**Recent upstream changes:**
-- [Update Instructions](https://www.bookstackapp.com/docs/admin/updates)
-- [Update details on blog](https://www.bookstackapp.com/blog/bookstack-release-v26-12-1/)
-- This is a security release to address a range of vulnerabilities:
-- SAML2 autoload requests were found to not be verifying peers in HTTPS/TLS certificates.
-- When using SAML2/LDAP/OIDC, with a custom ID attribute, an empty ID from the identity provider could mismatch users on login.
-
-Currently tracked upstream-unfixed findings (no fix released): `CVE-2013-7445`, `CVE-2019-19449`, `CVE-2019-19814`, `CVE-2021-3847`, `CVE-2021-3864`, `CVE-2024-21803`, `CVE-2024-58015`, `CVE-2025-69720`, `CVE-2026-0004`, `CVE-2026-113351` (+55 more in CI artifacts).
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2013-7445`, `CVE-2019-19449`, `CVE-2019-19814`, `CVE-2021-3847`, `CVE-2021-3864`, `CVE-2024-21803`, `CVE-2024-58015`, `CVE-2025-69720`, `CVE-2026-0004`, `CVE-2026-113351` (+47 more in CI artifacts).
 <!-- versions:end -->
 
 ---
