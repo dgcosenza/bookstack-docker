@@ -61,13 +61,13 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 218.8 MB, arm64: 211.3 MB` |
 | Last verified build (UTC) | `2026-12-22` |
-| Published multi-arch digest | `dgcosenza/bookstack@sha256:96f898ab04f34bd3a372ba8e9631b62b129e963c315ba56361a79544c68a0297` |
-| GHCR mirror | `ghcr.io/dgcosenza/bookstack@sha256:96f898ab04f34bd3a372ba8e9631b62b129e963c315ba56361a79544c68a0297` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/bookstack@sha256:96f898ab04f34bd3a372ba8e9631b62b129e963c315ba56361a79544c68a0297` |
+| Published multi-arch digest | `dgcosenza/bookstack@sha256:631d4896b906f88104b10bf0bbacdc37223679b5e2e2f54152a13bddf24cd265` |
+| GHCR mirror | `ghcr.io/dgcosenza/bookstack@sha256:631d4896b906f88104b10bf0bbacdc37223679b5e2e2f54152a13bddf24cd265` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/bookstack@sha256:631d4896b906f88104b10bf0bbacdc37223679b5e2e2f54152a13bddf24cd265` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (63 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (65 upstream-unfixed) |
 
-Currently tracked upstream-unfixed findings (no fix released): `CVE-2013-7445`, `CVE-2019-19449`, `CVE-2019-19814`, `CVE-2021-3847`, `CVE-2021-3864`, `CVE-2024-21803`, `CVE-2024-58015`, `CVE-2025-69720`, `CVE-2026-0004`, `CVE-2026-113351` (+53 more in CI artifacts).
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2013-7445`, `CVE-2019-19449`, `CVE-2019-19814`, `CVE-2021-3847`, `CVE-2021-3864`, `CVE-2024-21803`, `CVE-2024-58015`, `CVE-2025-69720`, `CVE-2026-0004`, `CVE-2026-113351` (+55 more in CI artifacts).
 <!-- versions:end -->
 
 ---

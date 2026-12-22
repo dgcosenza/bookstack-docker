@@ -10,9 +10,8 @@ Maintained by **Daniel G. Cosenza from FNX Labs**.
 - Verified components: BookStack `26.12.1`, Base OS `Debian 13.8 (trixie-slim)`.
 - Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
 - Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
-- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (63 upstream-unfixed).
-- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/bookstack@sha256:96f898ab04f34bd3a372ba8e9631b62b129e963c315ba56361a79544c68a0297` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
-
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (65 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/bookstack@sha256:631d4896b906f88104b10bf0bbacdc37223679b5e2e2f54152a13bddf24cd265` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
 ## [26.12.1] - 2026-12-21
 
 ### Automated Daily Build
