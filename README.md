@@ -61,9 +61,9 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 218.8 MB, arm64: 211.3 MB` |
 | Last verified build (UTC) | `2026-12-23` |
-| Published multi-arch digest | `dgcosenza/bookstack@sha256:4d4aaa628a9fdf67e576b8d3f3a00b88c40121b98678ecd5314d6db0ad009a58` |
-| GHCR mirror | `ghcr.io/dgcosenza/bookstack@sha256:4d4aaa628a9fdf67e576b8d3f3a00b88c40121b98678ecd5314d6db0ad009a58` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/bookstack@sha256:4d4aaa628a9fdf67e576b8d3f3a00b88c40121b98678ecd5314d6db0ad009a58` |
+| Published multi-arch digest | `dgcosenza/bookstack@sha256:817ed01742fdb67c2757c948c1922f731a7e019e3798a0914df0b92c7d69d412` |
+| GHCR mirror | `ghcr.io/dgcosenza/bookstack@sha256:817ed01742fdb67c2757c948c1922f731a7e019e3798a0914df0b92c7d69d412` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/bookstack@sha256:817ed01742fdb67c2757c948c1922f731a7e019e3798a0914df0b92c7d69d412` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (75 upstream-unfixed) |
 
