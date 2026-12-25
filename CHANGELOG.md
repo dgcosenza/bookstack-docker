@@ -4,6 +4,15 @@ All notable changes to `dgcosenza/bookstack` are documented in this file.
 
 Maintained by **Daniel G. Cosenza from FNX Labs**.
 
+## [26.12.1] - 2026-12-25
+
+### Automated Daily Build
+- Verified components: BookStack `26.12.1`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
+- CVEs resolved since previous scan: `CVE-2026-157637`.
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/bookstack@sha256:98a45b62e1c1e1de4ff49241c7917e1de79497bce8ed535a687250d84defb3d1` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
 ## [26.12.1] - 2026-12-24
 
 ### Automated Daily Build
