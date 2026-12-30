@@ -60,14 +60,14 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 218.8 MB, arm64: 211.3 MB` |
-| Last verified build (UTC) | `2026-12-29` |
-| Published multi-arch digest | `dgcosenza/bookstack@sha256:15aa0c440765b661b1e8ae91c26b8c08ce323068be33b26e7e8c263b1cd43341` |
-| GHCR mirror | `ghcr.io/dgcosenza/bookstack@sha256:15aa0c440765b661b1e8ae91c26b8c08ce323068be33b26e7e8c263b1cd43341` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/bookstack@sha256:15aa0c440765b661b1e8ae91c26b8c08ce323068be33b26e7e8c263b1cd43341` |
+| Last verified build (UTC) | `2026-12-30` |
+| Published multi-arch digest | `dgcosenza/bookstack@sha256:7b46a6330346e77d8cf5aff609de394ca9f7a03d669441b454cd7e918d342f11` |
+| GHCR mirror | `ghcr.io/dgcosenza/bookstack@sha256:7b46a6330346e77d8cf5aff609de394ca9f7a03d669441b454cd7e918d342f11` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/bookstack@sha256:7b46a6330346e77d8cf5aff609de394ca9f7a03d669441b454cd7e918d342f11` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (154 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (91 upstream-unfixed) |
 
-Currently tracked upstream-unfixed findings (no fix released): `CVE-2013-7445`, `CVE-2019-19449`, `CVE-2019-19814`, `CVE-2021-3847`, `CVE-2021-3864`, `CVE-2024-21803`, `CVE-2024-58015`, `CVE-2025-69720`, `CVE-2026-0004`, `CVE-2026-113351` (+144 more in CI artifacts).
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2013-7445`, `CVE-2019-19449`, `CVE-2019-19814`, `CVE-2021-3847`, `CVE-2021-3864`, `CVE-2024-21803`, `CVE-2024-58015`, `CVE-2025-69720`, `CVE-2026-0004`, `CVE-2026-113351` (+81 more in CI artifacts).
 <!-- versions:end -->
 
 ---
