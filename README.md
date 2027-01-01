@@ -31,7 +31,9 @@
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
 [![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
 
-A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container image of [BookStack](https://www.bookstackapp.com/) — self-hosted documentation and wiki platform powered by PHP 8.4 + Apache. Maintained by **Daniel G. Cosenza from FNX Labs**.
+> **What it is for (Cloud, Docs & Files):** Self-hosted wiki and knowledge base platform organized into shelves, books, chapters, and pages with WYSIWYG and Markdown editors for team or personal documentation.
+
+A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container image of [BookStack](https://www.bookstackapp.com/) - self-hosted documentation and wiki platform powered by PHP 8.4 + Apache. Maintained by **Daniel G. Cosenza from FNX Labs**.
 
 - **Docker Hub:** [`dgcosenza/bookstack`](https://hub.docker.com/r/dgcosenza/bookstack)
 - **GitHub Container Registry (GHCR):** [`ghcr.io/dgcosenza/bookstack`](https://github.com/dgcosenza/bookstack-docker/pkgs/container/bookstack) (identical signed multi-arch digest)
@@ -84,7 +86,7 @@ Identical OCI digests are published to **Docker Hub** (`dgcosenza/bookstack`), *
 | `26` | Moving | Latest verified BookStack 26.x build. |
 | `latest` | Moving | Latest verified BookStack build. |
 
-**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays — see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
+**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays - see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
 
 **Production pinning:** Pin by immutable digest:
 
@@ -192,5 +194,5 @@ docker buildx build \
 
 ## License
 
-- **Packaging, Dockerfile, scripts, and CI workflows:** [MIT License](https://github.com/dgcosenza/bookstack-docker/blob/main/LICENSE) — copyright **Daniel G. Cosenza from FNX Labs**.
-- **Upstream application (BookStack):** `MIT` — see [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/bookstack-docker/blob/main/THIRD-PARTY-NOTICES.md) and [upstream license](https://github.com/BookStackApp/BookStack/blob/release/LICENSE).
+- **Packaging, Dockerfile, scripts, and CI workflows:** [MIT License](https://github.com/dgcosenza/bookstack-docker/blob/main/LICENSE) - copyright **Daniel G. Cosenza from FNX Labs**.
+- **Upstream application (BookStack):** `MIT` - see [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/bookstack-docker/blob/main/THIRD-PARTY-NOTICES.md) and [upstream license](https://github.com/BookStackApp/BookStack/blob/release/LICENSE).
